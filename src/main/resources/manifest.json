@@ -1,0 +1,27 @@
+{
+    "Group": "TargetingTo",
+    "Name": "TargetingTo",
+    "Version": "1.0.0",
+    "Description": "Visualize the name and package of what you are seeing!",
+    "Authors": [
+        {
+            "Name": "Sr-Alex",
+            "Email": "alexandre.n314159@gmail.com",
+            "Url": "https://github.com/sr-alex"
+        }
+    ],
+    "Website": "https://github.com/sr-alex",
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "Dependencies": {
+        "Hytale:AssetModule": "*"
+    },
+    "OptionalDependencies": {
+
+    },
+    "ServerVersion": ">=0.7.5",
+    "Main": "sweet.TargetingTo.TargetingToPlugin",
+    "UpdateChecker": {
+        "CurseForge": ""
+    }
+}

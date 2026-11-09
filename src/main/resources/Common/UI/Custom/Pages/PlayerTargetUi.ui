@@ -1,0 +1,49 @@
+@TargetLabelStyle = LabelStyle(
+TextColor: #ffffff,
+FontSize: 16,
+FontName: "Default",
+HorizontalAlignment: Start,
+VerticalAlignment: Center,
+Wrap: true
+);
+
+@PackNameStyle = LabelStyle(
+TextColor: #278EF2,
+FontSize: 14,
+FontName: "Default",
+RenderBold: true,
+HorizontalAlignment: Start,
+VerticalAlignment: Center
+);
+
+Group #TargetContainer {
+  Anchor: (Width: 256, Height: 96, Top: 48);
+  Background: (TexturePath: "../Images/targetHudFrame.png");
+  LayoutMode: Center;
+  Padding: (Horizontal: 8, Top: 16, Bottom: 12);
+  Visible: true;
+
+  Group {
+    LayoutMode: Top;
+    Anchor: (Width: 172, Vertical: 1);
+    Label #Target {
+      Text: "";
+      Anchor: (Width: 172);
+      Style: @TargetLabelStyle;
+    }
+
+    Label #PackName {
+      Text: "";
+      Anchor: (Width: 172);
+      Style: @PackNameStyle;
+    }
+  }
+
+  Group {
+    Anchor: (Width: 64, Height: 64);
+
+    AssetImage #TargetIcon {
+      Anchor: (Full: 0);
+    }
+  }
+}
