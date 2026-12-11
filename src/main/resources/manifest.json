@@ -17,9 +17,9 @@
         "Hytale:AssetModule": "*"
     },
     "OptionalDependencies": {
-
+        
     },
-    "ServerVersion": ">=0.7.5",
+    "ServerVersion": ">=0.8.0",
     "Main": "sweet.TargetingTo.TargetingToPlugin",
     "UpdateChecker": {
         "CurseForge": ""

@@ -9,7 +9,7 @@ import com.hypixel.hytale.server.core.modules.entity.component.ModelComponent;
 import com.hypixel.hytale.server.core.modules.entity.item.ItemComponent;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
-import com.hypixel.hytale.server.npc.entities.NPCEntity;
+import com.hypixel.hytale.server.npc.components.NPCComponent;
 
 import sweet.TargetingTo.components.PlayerTargetComponent;
 import sweet.TargetingTo.hud.TargetHud;
@@ -43,7 +43,7 @@ public class HandlePlayerTarget{
 	}
 
 	private static String getEntityName(Ref<EntityStore> targetEntity, Store<EntityStore> store, PlayerTargetComponent targetComponent) {
-		NPCEntity targetNpc = store.getComponent(targetEntity, NPCEntity.getComponentType());
+		NPCComponent targetNpc = store.getComponent(targetEntity, NPCComponent.getComponentType());
 		PlayerRef targetPlayer = store.getComponent(targetEntity, PlayerRef.getComponentType());
 		ItemComponent targetItem = store.getComponent(targetEntity, ItemComponent.getComponentType());
 
